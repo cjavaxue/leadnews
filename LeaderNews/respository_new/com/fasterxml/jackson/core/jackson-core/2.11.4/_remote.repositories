@@ -1,0 +1,10 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Sat Nov 15 02:08:33 CST 2025
+jackson-core-2.11.4.jar>central=
+jackson-core-2.11.4.pom>spring=
+jackson-core-2.11.4.pom>central=
+jackson-core-2.11.4.pom>aliyun-public=
+jackson-core-2.11.4.jar>spring=
+jackson-core-2.11.4.jar>aliyun-public=
+jackson-core-2.11.4.jar>aliyunmaven=
+jackson-core-2.11.4.pom>aliyunmaven=

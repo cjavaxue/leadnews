@@ -1,0 +1,12 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Apr 16 23:31:43 CST 2026
+commons-lang-2.6.jar>spring=
+commons-lang-2.6.jar>aliyunmaven=
+commons-lang-2.6.jar>alimaven=
+commons-lang-2.6.pom>aliyunmaven=
+commons-lang-2.6.pom>aliyun-public=
+commons-lang-2.6.jar>central=
+commons-lang-2.6.jar>aliyun-public=
+commons-lang-2.6.pom>central=
+commons-lang-2.6.pom>spring=
+commons-lang-2.6.pom>alimaven=

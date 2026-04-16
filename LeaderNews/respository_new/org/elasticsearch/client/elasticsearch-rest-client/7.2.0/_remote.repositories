@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:40:06 CST 2025
+elasticsearch-rest-client-7.2.0.pom>aliyun-public=
+elasticsearch-rest-client-7.2.0.jar>aliyun-public=
+elasticsearch-rest-client-7.2.0.jar>aliyunmaven=
+elasticsearch-rest-client-7.2.0.pom>spring=
+elasticsearch-rest-client-7.2.0.jar>spring=
+elasticsearch-rest-client-7.2.0.pom>aliyunmaven=

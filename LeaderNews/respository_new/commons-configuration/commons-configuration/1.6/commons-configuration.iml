@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module org.jetbrains.idea.maven.project.MavenProjectsManager.isMavenModule="true" type="JAVA_MODULE" version="4">
+  <component name="MavenCustomPomFilePath">
+    <option name="mavenPomFileUrl" value="file://$MODULE_DIR$/commons-configuration-1.6.pom" />
+  </component>
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_1_6">
+    <output url="file://$MODULE_DIR$/target/classes" />
+    <output-test url="file://$MODULE_DIR$/target/test-classes" />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/target" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module" module-name="commons-collections (4)" />
+    <orderEntry type="module" module-name="commons-lang (1)" />
+    <orderEntry type="module" module-name="commons-logging (5)" />
+    <orderEntry type="module" module-name="commons-digester (1)" />
+    <orderEntry type="module" module-name="commons-beanutils (1)" />
+    <orderEntry type="module" module-name="commons-beanutils-core" />
+    <orderEntry type="module" module-name="commons-codec" />
+    <orderEntry type="module" module-name="commons-jxpath" />
+    <orderEntry type="library" scope="PROVIDED" name="Maven: xerces:xercesImpl:2.3.0" level="project" />
+    <orderEntry type="library" scope="PROVIDED" name="Maven: xalan:xalan:2.7.0" level="project" />
+    <orderEntry type="module" module-name="xml-apis" scope="PROVIDED" />
+    <orderEntry type="library" name="Maven: javax.servlet:servlet-api:2.4" level="project" />
+    <orderEntry type="library" name="Maven: javax.mail:mail:1.4" level="project" />
+    <orderEntry type="library" name="Maven: javax.activation:activation:1.1" level="project" />
+    <orderEntry type="library" name="Maven: ant:ant:1.6.5" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: commons-dbcp:commons-dbcp:1.2.2" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: commons-pool:commons-pool:1.4" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: hsqldb:hsqldb:1.7.2.2" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: dbunit:dbunit:2.1" level="project" />
+    <orderEntry type="module" module-name="junit (1)" scope="TEST" />
+    <orderEntry type="library" scope="TEST" name="Maven: junit-addons:junit-addons:1.4" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: xerces:xmlParserAPIs:2.6.2" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: mockobjects:mockobjects-core:0.09" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: mockobjects:mockobjects-jdk1.4-j2ee1.3:0.09" level="project" />
+    <orderEntry type="library" scope="TEST" name="Maven: log4j:log4j:1.2.8" level="project" />
+  </component>
+</module>

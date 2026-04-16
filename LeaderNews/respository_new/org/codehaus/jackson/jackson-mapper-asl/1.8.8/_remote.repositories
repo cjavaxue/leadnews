@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:40:05 CST 2025
+jackson-mapper-asl-1.8.8.jar>aliyunmaven=
+jackson-mapper-asl-1.8.8.jar>spring=
+jackson-mapper-asl-1.8.8.pom>aliyunmaven=
+jackson-mapper-asl-1.8.8.pom>aliyun-public=
+jackson-mapper-asl-1.8.8.pom>spring=
+jackson-mapper-asl-1.8.8.jar>aliyun-public=

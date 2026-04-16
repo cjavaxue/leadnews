@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:21:12 CST 2025
+parent-0.5.0.pom>aliyunmaven=
+parent-0.5.0.pom>central=
+parent-0.5.0.pom>spring=
+parent-0.5.0.pom>aliyun-public=

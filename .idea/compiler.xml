@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="minio-demo" />
+        <module name="cglib" />
+        <module name="commons-chain" />
+        <module name="commons-io (1)" />
+        <module name="commons-beanutils (3)" />
+        <module name="commons-net" />
+        <module name="xml-apis" />
+        <module name="commons-lang" />
+        <module name="commons-collections (5)" />
+        <module name="commons-configuration (1)" />
+        <module name="heima-leadnews-search" />
+        <module name="heima-leadnews-common" />
+        <module name="joda-time (3)" />
+        <module name="aopalliance" />
+        <module name="commons-pool" />
+        <module name="commons-beanutils (2)" />
+        <module name="commons-io (2)" />
+        <module name="joda-time" />
+        <module name="tess4j-demo" />
+        <module name="antlr" />
+        <module name="heima-leadnews-admin" />
+        <module name="commons-digester (1)" />
+        <module name="task-demo" />
+        <module name="xxljob-demo" />
+        <module name="commons-logging-api" />
+        <module name="heima-leadnews-app-gateway" />
+        <module name="commons-lang (3)" />
+        <module name="sslext" />
+        <module name="commons-collections (3)" />
+        <module name="heima-leadnews-schedule" />
+        <module name="commons-codec" />
+        <module name="jline" />
+        <module name="commons-logging (6)" />
+        <module name="heima-leadnews-model" />
+        <module name="freemarker-demo" />
+        <module name="commons-beanutils (4)" />
+        <module name="heima-leadnews-wemedia" />
+        <module name="xml-apis (1)" />
+        <module name="commons-beanutils" />
+        <module name="commons-collections (4)" />
+        <module name="es-init" />
+        <module name="mysql-connector-java (1)" />
+        <module name="commons-codec (5)" />
+        <module name="asm" />
+        <module name="commons-logging (5)" />
+        <module name="mongo-demo" />
+        <module name="heima-leadnews-seata" />
+        <module name="commons-cli" />
+        <module name="commons-beanutils-core" />
+        <module name="commons-io (5)" />
+        <module name="heima-leadnews-article" />
+        <module name="backport-util-concurrent" />
+        <module name="logkit" />
+        <module name="commons-io" />
+        <module name="commons-collections (1)" />
+        <module name="bctsp-jdk14" />
+        <module name="commons-lang (1)" />
+        <module name="mysql-connector-java" />
+        <module name="stax-api" />
+        <module name="heima-leadnews-utils" />
+        <module name="commons-codec (4)" />
+        <module name="commons-logging" />
+        <module name="xmlenc" />
+        <module name="commons-logging (4)" />
+        <module name="heima-leadnews-user" />
+        <module name="heima-leadnews-admin-gateway" />
+        <module name="commons-collections" />
+        <module name="xpp3_min" />
+        <module name="commons-collections (2)" />
+        <module name="commons-lang (2)" />
+        <module name="commons-logging (3)" />
+        <module name="commons-codec (3)" />
+        <module name="commons-digester" />
+        <module name="commons-fileupload" />
+        <module name="xercesImpl" />
+        <module name="commons-configuration" />
+        <module name="heima-leadnews-wemedia-gateway" />
+        <module name="commons-validator" />
+        <module name="commons-beanutils (1)" />
+        <module name="junit (1)" />
+        <module name="commons-io (3)" />
+        <module name="heima-leadnews-behavior" />
+        <module name="classworlds" />
+        <module name="heima-leadnews-feign-api" />
+        <module name="commons-codec (2)" />
+        <module name="avalon-framework" />
+        <module name="dom4j" />
+        <module name="xmlpull" />
+        <module name="commons-jxpath" />
+        <module name="commons-logging (2)" />
+        <module name="joda-time (1)" />
+        <module name="log4j (1)" />
+        <module name="log4j" />
+        <module name="classworlds (1)" />
+        <module name="heima-file-starter" />
+        <module name="junit" />
+        <module name="junit (2)" />
+        <module name="commons-httpclient" />
+        <module name="commons-io (4)" />
+        <module name="kafka-demo" />
+        <module name="commons-codec (1)" />
+        <module name="oro" />
+        <module name="antlr (1)" />
+        <module name="heima-leadnews-comment" />
+        <module name="commons-logging (1)" />
+        <module name="joda-time (2)" />
+        <module name="commons-cli (1)" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel target="17">
+      <module name="antlr" target="1.6" />
+      <module name="antlr (1)" target="1.6" />
+      <module name="aopalliance" target="1.6" />
+      <module name="asm" target="1.6" />
+      <module name="asm-parent" target="1.5" />
+      <module name="avalon-framework" target="1.6" />
+      <module name="backport-util-concurrent" target="1.6" />
+      <module name="bctsp-jdk14" target="1.6" />
+      <module name="cglib" target="1.6" />
+      <module name="classworlds" target="1.6" />
+      <module name="classworlds (1)" target="1.6" />
+      <module name="commons-beanutils" target="1.6" />
+      <module name="commons-beanutils (1)" target="1.6" />
+      <module name="commons-beanutils (2)" target="1.5" />
+      <module name="commons-beanutils (3)" target="1.5" />
+      <module name="commons-beanutils (4)" target="1.6" />
+      <module name="commons-beanutils-core" target="1.6" />
+      <module name="commons-chain" target="1.6" />
+      <module name="commons-cli" target="1.6" />
+      <module name="commons-cli (1)" target="1.4" />
+      <module name="commons-codec" target="1.6" />
+      <module name="commons-codec (1)" target="1.5" />
+      <module name="commons-codec (2)" target="1.6" />
+      <module name="commons-codec (3)" target="1.6" />
+      <module name="commons-codec (4)" target="1.7" />
+      <module name="commons-codec (5)" target="1.7" />
+      <module name="commons-collections" target="1.6" />
+      <module name="commons-collections (1)" target="1.6" />
+      <module name="commons-collections (2)" target="1.6" />
+      <module name="commons-collections (3)" target="1.6" />
+      <module name="commons-collections (4)" target="1.2" />
+      <module name="commons-collections (5)" target="1.3" />
+      <module name="commons-configuration" target="1.6" />
+      <module name="commons-configuration (1)" target="1.5" />
+      <module name="commons-digester" target="1.6" />
+      <module name="commons-digester (1)" target="1.6" />
+      <module name="commons-fileupload" target="1.6" />
+      <module name="commons-httpclient" target="1.6" />
+      <module name="commons-io" target="1.3" />
+      <module name="commons-io (1)" target="1.5" />
+      <module name="commons-io (2)" target="1.6" />
+      <module name="commons-io (3)" target="1.6" />
+      <module name="commons-io (4)" target="1.7" />
+      <module name="commons-io (5)" target="1.6" />
+      <module name="commons-jxpath" target="1.3" />
+      <module name="commons-lang" target="1.6" />
+      <module name="commons-lang (1)" target="1.2" />
+      <module name="commons-lang (2)" target="1.3" />
+      <module name="commons-lang (3)" target="1.3" />
+      <module name="commons-logging" target="1.6" />
+      <module name="commons-logging (1)" target="1.6" />
+      <module name="commons-logging (2)" target="1.2" />
+      <module name="commons-logging (3)" target="1.6" />
+      <module name="commons-logging (4)" target="1.6" />
+      <module name="commons-logging (5)" target="1.1" />
+      <module name="commons-logging (6)" target="1.1" />
+      <module name="commons-logging-api" target="1.6" />
+      <module name="commons-net" target="1.5" />
+      <module name="commons-pool" target="1.5" />
+      <module name="commons-validator" target="1.6" />
+      <module name="dom4j" target="1.6" />
+      <module name="es-init" target="1.8" />
+      <module name="freemarker-demo" target="1.8" />
+      <module name="heima-file-starter" target="1.8" />
+      <module name="heima-leadnews" target="1.8" />
+      <module name="heima-leadnews-admin" target="1.8" />
+      <module name="heima-leadnews-admin-gateway" target="1.8" />
+      <module name="heima-leadnews-app-gateway" target="1.8" />
+      <module name="heima-leadnews-article" target="1.8" />
+      <module name="heima-leadnews-basic" target="1.8" />
+      <module name="heima-leadnews-behavior" target="1.8" />
+      <module name="heima-leadnews-comment" target="8" />
+      <module name="heima-leadnews-common" target="1.8" />
+      <module name="heima-leadnews-feign-api" target="1.8" />
+      <module name="heima-leadnews-gateway" target="1.8" />
+      <module name="heima-leadnews-model" target="1.8" />
+      <module name="heima-leadnews-schedule" target="1.8" />
+      <module name="heima-leadnews-search" target="1.8" />
+      <module name="heima-leadnews-seata" target="1.8" />
+      <module name="heima-leadnews-service" target="1.8" />
+      <module name="heima-leadnews-test" target="1.8" />
+      <module name="heima-leadnews-user" target="1.8" />
+      <module name="heima-leadnews-utils" target="1.8" />
+      <module name="heima-leadnews-wemedia" target="1.8" />
+      <module name="heima-leadnews-wemedia-gateway" target="1.8" />
+      <module name="jline" target="1.3" />
+      <module name="joda-time" target="1.5" />
+      <module name="joda-time (1)" target="1.5" />
+      <module name="joda-time (2)" target="1.5" />
+      <module name="joda-time (3)" target="1.5" />
+      <module name="junit" target="1.5" />
+      <module name="junit (1)" target="1.6" />
+      <module name="junit (2)" target="1.6" />
+      <module name="kafka-demo" target="1.8" />
+      <module name="log4j" target="1.6" />
+      <module name="log4j (1)" target="1.4" />
+      <module name="logkit" target="1.6" />
+      <module name="minio-demo" target="1.8" />
+      <module name="mongo-demo" target="1.8" />
+      <module name="mysql-connector-java" target="1.6" />
+      <module name="mysql-connector-java (1)" target="1.6" />
+      <module name="oro" target="1.6" />
+      <module name="sslext" target="1.6" />
+      <module name="stax-api" target="1.6" />
+      <module name="task-demo" target="1.8" />
+      <module name="tess4j-demo" target="1.8" />
+      <module name="xercesImpl" target="1.6" />
+      <module name="xml-apis" target="1.6" />
+      <module name="xml-apis (1)" target="1.6" />
+      <module name="xmlenc" target="1.6" />
+      <module name="xmlpull" target="1.6" />
+      <module name="xpp3_min" target="1.6" />
+      <module name="xxljob-demo" target="1.8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="es-init" options="-parameters" />
+      <module name="freemarker-demo" options="-parameters" />
+      <module name="heima-file-starter" options="-parameters" />
+      <module name="heima-leadnews-admin" options="-parameters" />
+      <module name="heima-leadnews-admin-gateway" options="-parameters" />
+      <module name="heima-leadnews-app-gateway" options="-parameters" />
+      <module name="heima-leadnews-article" options="-parameters" />
+      <module name="heima-leadnews-behavior" options="-parameters" />
+      <module name="heima-leadnews-common" options="-parameters" />
+      <module name="heima-leadnews-feign-api" options="-parameters" />
+      <module name="heima-leadnews-model" options="-parameters" />
+      <module name="heima-leadnews-schedule" options="-parameters" />
+      <module name="heima-leadnews-search" options="-parameters" />
+      <module name="heima-leadnews-seata" options="-parameters" />
+      <module name="heima-leadnews-user" options="-parameters" />
+      <module name="heima-leadnews-utils" options="-parameters" />
+      <module name="heima-leadnews-wemedia" options="-parameters" />
+      <module name="heima-leadnews-wemedia-gateway" options="-parameters" />
+      <module name="junit" options="-Xlint:unchecked -Xdoclint:accessibility,reference,syntax" />
+      <module name="kafka-demo" options="-parameters" />
+      <module name="minio-demo" options="-parameters" />
+      <module name="mongo-demo" options="-parameters" />
+      <module name="task-demo" options="-parameters" />
+      <module name="tess4j-demo" options="-parameters" />
+      <module name="xxljob-demo" options="-parameters" />
+    </option>
+  </component>
+</project>

@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:07:42 CST 2025
+hbase-shaded-protobuf-2.1.0.jar>spring=
+hbase-shaded-protobuf-2.1.0.pom>spring=
+hbase-shaded-protobuf-2.1.0.jar>aliyun-public=
+hbase-shaded-protobuf-2.1.0.jar>aliyunmaven=
+hbase-shaded-protobuf-2.1.0.pom>aliyunmaven=
+hbase-shaded-protobuf-2.1.0.pom>aliyun-public=

@@ -1,0 +1,10 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Sat Nov 15 02:08:37 CST 2025
+lettuce-core-5.3.6.RELEASE.jar>central=
+lettuce-core-5.3.6.RELEASE.jar>alimaven=
+lettuce-core-5.3.6.RELEASE.jar>aliyunmaven=
+lettuce-core-5.3.6.RELEASE.pom>central=
+lettuce-core-5.3.6.RELEASE.pom>aliyun-public=
+lettuce-core-5.3.6.RELEASE.pom>alimaven=
+lettuce-core-5.3.6.RELEASE.jar>aliyun-public=
+lettuce-core-5.3.6.RELEASE.pom>aliyunmaven=

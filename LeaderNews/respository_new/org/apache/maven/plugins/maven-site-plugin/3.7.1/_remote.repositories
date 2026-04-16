@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Apr 16 23:34:33 CST 2026
+maven-site-plugin-3.7.1.jar>central=
+maven-site-plugin-3.7.1.jar>aliyun-public=
+maven-site-plugin-3.7.1.pom>central=
+maven-site-plugin-3.7.1.jar>alimaven=
+maven-site-plugin-3.7.1.pom>alimaven=
+maven-site-plugin-3.7.1.pom>aliyun-public=

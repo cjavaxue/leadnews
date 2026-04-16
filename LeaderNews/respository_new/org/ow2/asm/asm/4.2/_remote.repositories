@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Apr 16 23:23:20 CST 2026
+asm-4.2.jar>alimaven=
+asm-4.2.pom>alimaven=
+asm-4.2.pom>spring=
+asm-4.2.jar>spring=
+asm-4.2.jar>aliyunmaven=
+asm-4.2.pom>aliyunmaven=

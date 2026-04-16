@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  
+  <parent>
+    <groupId>org.sonatype.oss</groupId>
+    <artifactId>oss-parent</artifactId>
+    <version>7</version>
+  </parent>
+
+  <groupId>org.joda.external</groupId>
+  <artifactId>reflow-parent</artifactId>
+  <version>1.2</version>
+  <packaging>pom</packaging>
+
+  <name>Reflow Maven Skin Parent (fork)</name>
+  <description>Reflow Maven skin and supporting libraries parent</description>
+  <inceptionYear>2012</inceptionYear>
+  
+  <modules>
+    <module>reflow-velocity-tools</module>
+    <module>reflow-maven-skin</module>
+  </modules>
+
+  <url>https://github.com/JodaOrg/reflow-maven-skin</url>
+
+  <scm>
+    <connection>scm:git:https://github.com/JodaOrg/reflow-maven-skin.git</connection>
+    <developerConnection>scm:git:https://github.com/JodaOrg/reflow-maven-skin.git</developerConnection>
+    <url>https://github.com/JodaOrg/reflow-maven-skin</url>
+    <tag>reflow-parent-1.2</tag>
+  </scm>
+  <issueManagement>
+    <system>GitHub</system>
+    <url>http://github.com/JodaOrg/reflow-maven-skin/issues</url>
+  </issueManagement>
+
+  <licenses>
+    <license>
+      <name>The Apache Software License, Version 2.0</name>
+      <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+
+  <organization>
+    <name>Joda.org</name>
+    <url>http://www.joda.org</url>
+  </organization>
+
+  <developers>
+    <developer>
+      <id>andriusvelykis</id>
+      <name>Andrius Velykis</name>
+      <timezone>0</timezone>
+      <url>http://andrius.velykis.lt</url>
+    </developer>
+    <developer>
+      <id>jodastephen</id>
+      <name>Stephen Colebourne</name>
+      <timezone>0</timezone>
+      <url>https://github.com/jodastephen</url>
+    </developer>
+    <developer>
+      <id>bindul</id>
+      <name>Bindul Bhowmik</name>
+      <url>https://github.com/bindul</url>
+    </developer>
+  </developers>
+
+  <!-- ==================================================================== -->
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-release-plugin</artifactId>
+        <version>2.4.2</version>
+        <configuration>
+          <autoVersionSubmodules>true</autoVersionSubmodules>
+          <localCheckout>true</localCheckout>
+        </configuration>
+         <dependencies>
+            <dependency>
+               <groupId>org.apache.maven.scm</groupId>
+               <artifactId>maven-scm-provider-gitexe</artifactId>
+               <!-- This version is necessary for use with git version 1.8.5 -->
+               <version>1.8.1</version>
+            </dependency>
+         </dependencies>
+      </plugin>
+    </plugins>
+
+    <pluginManagement>
+      <plugins>
+        <plugin>
+          <groupId>org.apache.maven.plugins</groupId>
+          <artifactId>maven-compiler-plugin</artifactId>
+          <version>2.5.1</version>
+          <configuration>
+            <source>1.6</source>
+            <target>1.6</target>
+          </configuration>
+        </plugin>
+        <plugin>
+          <groupId>com.coderplus.maven.plugins</groupId>
+          <artifactId>copy-rename-maven-plugin</artifactId>
+          <version>1.0</version>
+        </plugin>
+      </plugins>
+    </pluginManagement>
+  </build>
+
+  <!-- ==================================================================== -->
+  <distributionManagement>
+    <repository>
+      <id>sonatype-joda-staging</id>
+      <name>Sonatype OSS staging repository</name>
+      <url>http://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
+      <layout>default</layout>
+    </repository>
+    <snapshotRepository>
+      <uniqueVersion>false</uniqueVersion>
+      <id>sonatype-joda-snapshot</id>
+      <name>Sonatype OSS snapshot repository</name>
+      <url>http://oss.sonatype.org/content/repositories/joda-snapshots</url>
+      <layout>default</layout>
+    </snapshotRepository>
+    <downloadUrl>http://oss.sonatype.org/content/repositories/joda-releases</downloadUrl>
+  </distributionManagement>
+
+</project>

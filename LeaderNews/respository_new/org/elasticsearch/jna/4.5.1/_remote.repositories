@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:21:31 CST 2025
+jna-4.5.1.jar>aliyunmaven=
+jna-4.5.1.jar>spring=
+jna-4.5.1.pom>spring=
+jna-4.5.1.pom>aliyunmaven=
+jna-4.5.1.jar>aliyun-public=
+jna-4.5.1.pom>aliyun-public=

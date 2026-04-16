@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:07:34 CST 2025
+jackson-bom-2.9.4.pom>spring=
+jackson-bom-2.9.4.pom>aliyunmaven=
+jackson-bom-2.9.4.pom>aliyun-public=

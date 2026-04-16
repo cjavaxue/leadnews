@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:40:05 CST 2025
+zookeeper-3.4.6.pom>aliyun-public=
+zookeeper-3.4.6.jar>aliyunmaven=
+zookeeper-3.4.6.jar>aliyun-public=
+zookeeper-3.4.6.jar>spring=
+zookeeper-3.4.6.pom>aliyunmaven=
+zookeeper-3.4.6.pom>spring=

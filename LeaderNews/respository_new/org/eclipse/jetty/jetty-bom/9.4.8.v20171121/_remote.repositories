@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:07:34 CST 2025
+jetty-bom-9.4.8.v20171121.pom>spring=
+jetty-bom-9.4.8.v20171121.pom>aliyun-public=
+jetty-bom-9.4.8.v20171121.pom>aliyunmaven=

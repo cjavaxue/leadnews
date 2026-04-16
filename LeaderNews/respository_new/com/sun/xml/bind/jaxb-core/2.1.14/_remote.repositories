@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Wed Jun 09 23:56:38 CST 2021
+jaxb-core-2.1.14.jar>spring=
+jaxb-core-2.1.14.jar>aliyunmaven=
+jaxb-core-2.1.14.pom>aliyunmaven=
+jaxb-core-2.1.14.pom>spring=

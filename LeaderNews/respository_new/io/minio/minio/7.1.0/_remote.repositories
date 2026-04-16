@@ -1,0 +1,10 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Sat Nov 15 02:08:49 CST 2025
+minio-7.1.0.jar>central=
+minio-7.1.0.pom>central=
+minio-7.1.0.jar>alimaven=
+minio-7.1.0.jar>aliyunmaven=
+minio-7.1.0.pom>aliyun-public=
+minio-7.1.0.pom>alimaven=
+minio-7.1.0.jar>aliyun-public=
+minio-7.1.0.pom>aliyunmaven=

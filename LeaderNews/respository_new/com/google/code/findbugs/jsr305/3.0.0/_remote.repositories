@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:40:05 CST 2025
+jsr305-3.0.0.jar>aliyunmaven=
+jsr305-3.0.0.pom>spring=
+jsr305-3.0.0.pom>aliyun-public=
+jsr305-3.0.0.jar>aliyun-public=
+jsr305-3.0.0.jar>spring=
+jsr305-3.0.0.pom>aliyunmaven=

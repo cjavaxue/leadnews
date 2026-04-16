@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:07:39 CST 2025
+junit-bom-5.3.2.pom>central=
+junit-bom-5.3.2.pom>aliyunmaven=
+junit-bom-5.3.2.pom>spring=
+junit-bom-5.3.2.pom>aliyun-public=

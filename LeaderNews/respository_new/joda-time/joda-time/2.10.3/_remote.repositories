@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:21:31 CST 2025
+joda-time-2.10.3.jar>aliyun-public=
+joda-time-2.10.3.pom>spring=
+joda-time-2.10.3.jar>spring=
+joda-time-2.10.3.pom>aliyun-public=
+joda-time-2.10.3.pom>aliyunmaven=
+joda-time-2.10.3.jar>aliyunmaven=

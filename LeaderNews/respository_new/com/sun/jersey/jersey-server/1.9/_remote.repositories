@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:07:36 CST 2025
+jersey-server-1.9.pom>spring=
+jersey-server-1.9.pom>aliyunmaven=
+jersey-server-1.9.pom>aliyun-public=

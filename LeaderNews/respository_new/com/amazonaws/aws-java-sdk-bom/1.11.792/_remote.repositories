@@ -1,0 +1,5 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:07:12 CST 2025
+aws-java-sdk-bom-1.11.792.pom>aliyunmaven=
+aws-java-sdk-bom-1.11.792.pom>alimaven=
+aws-java-sdk-bom-1.11.792.pom>central=

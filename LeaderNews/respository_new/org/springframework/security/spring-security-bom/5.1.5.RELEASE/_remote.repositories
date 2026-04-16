@@ -1,0 +1,6 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:07:40 CST 2025
+spring-security-bom-5.1.5.RELEASE.pom>central=
+spring-security-bom-5.1.5.RELEASE.pom>spring=
+spring-security-bom-5.1.5.RELEASE.pom>aliyunmaven=
+spring-security-bom-5.1.5.RELEASE.pom>aliyun-public=

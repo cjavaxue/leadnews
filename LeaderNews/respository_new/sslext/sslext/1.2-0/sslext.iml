@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module org.jetbrains.idea.maven.project.MavenProjectsManager.isMavenModule="true" type="JAVA_MODULE" version="4">
+  <component name="MavenCustomPomFilePath">
+    <option name="mavenPomFileUrl" value="file://$MODULE_DIR$/sslext-1.2-0.pom" />
+  </component>
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_1_6">
+    <output url="file://$MODULE_DIR$/target/classes" />
+    <output-test url="file://$MODULE_DIR$/target/test-classes" />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/target" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="Maven: struts:struts:1.2.7" level="project" />
+    <orderEntry type="module" module-name="commons-beanutils (1)" />
+    <orderEntry type="library" name="Maven: commons-chain:commons-chain:1.0" level="project" />
+    <orderEntry type="module" module-name="commons-digester" />
+    <orderEntry type="module" module-name="commons-collections (1)" />
+    <orderEntry type="module" module-name="xml-apis" />
+    <orderEntry type="library" name="Maven: commons-fileupload:commons-fileupload:1.0" level="project" />
+    <orderEntry type="module" module-name="commons-logging (4)" />
+    <orderEntry type="library" name="Maven: commons-validator:commons-validator:1.1.4" level="project" />
+    <orderEntry type="module" module-name="oro" />
+    <orderEntry type="module" module-name="antlr" />
+  </component>
+</module>

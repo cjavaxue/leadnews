@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:07:43 CST 2025
+xmlenc-0.52.jar>spring=
+xmlenc-0.52.jar>aliyun-public=
+xmlenc-0.52.jar>aliyunmaven=
+xmlenc-0.52.pom>aliyunmaven=
+xmlenc-0.52.pom>aliyun-public=
+xmlenc-0.52.pom>spring=

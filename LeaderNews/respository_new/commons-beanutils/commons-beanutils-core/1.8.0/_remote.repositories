@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:07:43 CST 2025
+commons-beanutils-core-1.8.0.pom>spring=
+commons-beanutils-core-1.8.0.jar>spring=
+commons-beanutils-core-1.8.0.jar>aliyun-public=
+commons-beanutils-core-1.8.0.pom>aliyun-public=
+commons-beanutils-core-1.8.0.pom>aliyunmaven=
+commons-beanutils-core-1.8.0.jar>aliyunmaven=

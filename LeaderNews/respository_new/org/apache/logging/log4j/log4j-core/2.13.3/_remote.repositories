@@ -1,0 +1,10 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Sat Nov 15 02:08:38 CST 2025
+log4j-core-2.13.3.jar>aliyunmaven=
+log4j-core-2.13.3.jar>central=
+log4j-core-2.13.3.jar>alimaven=
+log4j-core-2.13.3.pom>alimaven=
+log4j-core-2.13.3.pom>aliyunmaven=
+log4j-core-2.13.3.pom>central=
+log4j-core-2.13.3.pom>aliyun-public=
+log4j-core-2.13.3.jar>aliyun-public=

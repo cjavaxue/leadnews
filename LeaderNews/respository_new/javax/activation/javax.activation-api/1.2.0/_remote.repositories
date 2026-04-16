@@ -1,0 +1,9 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:07:36 CST 2025
+javax.activation-api-1.2.0.jar>aliyunmaven=
+javax.activation-api-1.2.0.pom>central=
+javax.activation-api-1.2.0.jar>central=
+javax.activation-api-1.2.0.pom>spring=
+javax.activation-api-1.2.0.jar>spring=
+javax.activation-api-1.2.0.pom>aliyunmaven=
+javax.activation-api-1.2.0.pom>aliyun-public=

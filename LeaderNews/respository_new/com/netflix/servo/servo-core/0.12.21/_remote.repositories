@@ -1,0 +1,10 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:21:15 CST 2025
+servo-core-0.12.21.jar>spring=
+servo-core-0.12.21.jar>aliyunmaven=
+servo-core-0.12.21.jar>aliyun-public=
+servo-core-0.12.21.jar>central=
+servo-core-0.12.21.pom>aliyun-public=
+servo-core-0.12.21.pom>central=
+servo-core-0.12.21.pom>spring=
+servo-core-0.12.21.pom>aliyunmaven=

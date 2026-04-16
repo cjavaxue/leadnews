@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module org.jetbrains.idea.maven.project.MavenProjectsManager.isMavenModule="true" type="JAVA_MODULE" version="4">
+  <component name="MavenCustomPomFilePath">
+    <option name="mavenPomFileUrl" value="file://$MODULE_DIR$/commons-chain-1.1.pom" />
+  </component>
+  <component name="NewModuleRootManager" LANGUAGE_LEVEL="JDK_1_6">
+    <output url="file://$MODULE_DIR$/target/classes" />
+    <output-test url="file://$MODULE_DIR$/target/test-classes" />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/target" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" scope="PROVIDED" name="Maven: javax.servlet:servlet-api:2.3" level="project" />
+    <orderEntry type="library" name="Maven: javax.portlet:portlet-api:1.0" level="project" />
+    <orderEntry type="library" name="Maven: myfaces:myfaces-api:1.1.0" level="project" />
+    <orderEntry type="module" module-name="commons-codec" />
+    <orderEntry type="module" module-name="commons-collections (2)" />
+    <orderEntry type="library" name="Maven: commons-el:commons-el:1.0" level="project" />
+    <orderEntry type="library" name="Maven: commons-fileupload:commons-fileupload:1.0" level="project" />
+    <orderEntry type="module" module-name="commons-lang" />
+    <orderEntry type="library" name="Maven: commons-validator:commons-validator:1.1.4" level="project" />
+    <orderEntry type="module" module-name="oro" />
+    <orderEntry type="library" name="Maven: javax.servlet:jstl:1.1.2" level="project" />
+    <orderEntry type="module" module-name="junit (1)" scope="TEST" />
+    <orderEntry type="module" module-name="commons-beanutils (1)" />
+    <orderEntry type="module" module-name="commons-digester" />
+    <orderEntry type="module" module-name="xml-apis" />
+    <orderEntry type="module" module-name="commons-logging (3)" />
+  </component>
+</module>

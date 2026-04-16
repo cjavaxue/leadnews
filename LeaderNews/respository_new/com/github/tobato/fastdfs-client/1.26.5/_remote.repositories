@@ -1,0 +1,8 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:07:42 CST 2025
+fastdfs-client-1.26.5.jar>aliyunmaven=
+fastdfs-client-1.26.5.jar>aliyun-public=
+fastdfs-client-1.26.5.pom>aliyun-public=
+fastdfs-client-1.26.5.pom>aliyunmaven=
+fastdfs-client-1.26.5.pom>spring=
+fastdfs-client-1.26.5.jar>spring=

@@ -1,0 +1,10 @@
+#NOTE: This is a Maven Resolver internal implementation file, its format can be changed without prior notice.
+#Thu Nov 13 16:21:09 CST 2025
+hystrix-core-1.5.18.jar>spring=
+hystrix-core-1.5.18.pom>aliyunmaven=
+hystrix-core-1.5.18.jar>aliyunmaven=
+hystrix-core-1.5.18.jar>aliyun-public=
+hystrix-core-1.5.18.pom>aliyun-public=
+hystrix-core-1.5.18.pom>spring=
+hystrix-core-1.5.18.pom>central=
+hystrix-core-1.5.18.jar>central=
